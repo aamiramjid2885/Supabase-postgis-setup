@@ -92,6 +92,9 @@ name        : Paris Food Fest
 lat         : 48.856600
 lng         : 2.352200
 distance_km : 343.923
+
+and to add an envetn we have 
+ Invoke-RestMethod -Uri "https://osebahkzfsamqjmmyojg.supabase.co/rest/v1/events" -Method Post -Headers @{"apikey"="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9zZWJhaGt6ZnNhbXFqbW15b2pnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY1Nzg1MTUsImV4cCI6MjA3MjE1NDUxNX0.0bUNWgJZQAEXjWHIuX38YXGkdY89ItRLRELd567Cs3Q";"Authorization"="Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9zZWJhaGt6ZnNhbXFqbW15b2pnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY1Nzg1MTUsImV4cCI6MjA3MjE1NDUxNX0.0bUNWgJZQAEXjWHIuX38YXGkdY89ItRLRELd567Cs3Q";"Content-Type"="application/json"} -Body '[{"name":"Miami Beach Festival","lat":25.7617,"lng":-80.1918},{"name":"Chicago Winter Market","lat":41.8781,"lng":-87.6298}]'
 ```
 
 **Security note**: For a production app, enable RLS and write explicit policies. For this trial, the RPC has EXECUTE grants for `anon`/`authenticated` so you can call it with the anon key.
